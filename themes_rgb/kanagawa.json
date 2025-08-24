@@ -1,0 +1,18 @@
+{
+    "sumiInk0": [25, 24, 33],
+    "sumiInk1": [31, 30, 42],
+    "sumiInk2": [38, 37, 52],
+    "sumiInk3": [44, 44, 63],
+    "fujiWhite": [220, 221, 229],
+    "oldWhite": [195, 196, 203],
+    "oniViolet": [146, 114, 191],
+    "sakuraPink": [255, 153, 174],
+    "carpYellow": [198, 154, 108],
+    "dragonBlue": [127, 135, 191],
+    "katanaGray": [116, 119, 136],
+    "waveAqua1": [122, 162, 162],
+    "waveAqua2": [108, 153, 153],
+    "winterGreen": [117, 169, 133],
+    "winterRed": [230, 134, 134],
+    "winterYellow": [223, 172, 118]
+  }

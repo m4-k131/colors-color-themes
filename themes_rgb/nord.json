@@ -1,0 +1,18 @@
+{
+    "polar_night_0": [46, 52, 64],
+    "polar_night_1": [59, 66, 82],
+    "polar_night_2": [67, 76, 94],
+    "polar_night_3": [76, 86, 106],
+    "snow_storm_0": [216, 222, 233],
+    "snow_storm_1": [229, 233, 240],
+    "snow_storm_2": [236, 239, 244],
+    "frost_0_blue": [143, 188, 187],
+    "frost_1_blue": [136, 192, 208],
+    "frost_2_blue": [129, 161, 193],
+    "frost_3_blue": [94, 129, 172],
+    "aurora_red": [191, 97, 106],
+    "aurora_orange": [208, 135, 112],
+    "aurora_yellow": [235, 203, 139],
+    "aurora_green": [163, 190, 140],
+    "aurora_purple": [180, 142, 173]
+  }
